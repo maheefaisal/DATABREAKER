@@ -1,0 +1,133 @@
+.welcome-screen {
+    justify-content: center;
+    align-items: center;
+}
+
+.fade-in {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.welcome-header {
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+}
+
+.skull-icon {
+    font-size: 4rem;
+    margin-bottom: var(--spacing-md);
+    animation: pulse-glow 2s infinite;
+}
+
+.welcome-title {
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-sm);
+    background: linear-gradient(135deg, var(--matrix-green), var(--matrix-green-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.welcome-subtitle {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    letter-spacing: 3px;
+    color: var(--matrix-green-light);
+    opacity: 0.8;
+}
+
+.welcome-description {
+    background: var(--surface);
+    border: 2px solid var(--matrix-green);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+    line-height: 1.8;
+}
+
+.warning-box {
+    display: flex;
+    gap: var(--spacing-md);
+    align-items: flex-start;
+    background: rgba(255, 23, 68, 0.1);
+    border: 2px solid var(--error-red);
+    border-radius: var(--radius-sm);
+    padding: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+    color: var(--error-red);
+}
+
+.warning-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.mission-brief {
+    background: var(--surface-elevated);
+    border-left: 4px solid var(--matrix-green);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+.mission-list {
+    list-style: none;
+    padding: 0;
+}
+
+.mission-list li {
+    padding: var(--spacing-sm) 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(0, 230, 118, 0.2);
+}
+
+.mission-list li:last-child {
+    border-bottom: none;
+}
+
+.start-button {
+    width: 100%;
+    padding: var(--spacing-lg);
+    font-size: 1.2rem;
+    font-weight: 700;
+    background: var(--matrix-green);
+    color: var(--obsidian);
+    border: none;
+    box-shadow: var(--shadow-glow-strong);
+    margin-bottom: var(--spacing-xl);
+}
+
+.start-button:hover {
+    background: var(--matrix-green-light);
+    transform: scale(1.02);
+}
+
+.footer-text {
+    text-align: center;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.footer-text p {
+    margin: var(--spacing-xs) 0;
+}
+
+@media (min-width: 768px) {
+    .welcome-title {
+        font-size: 3.5rem;
+    }
+
+    .skull-icon {
+        font-size: 5rem;
+    }
+}

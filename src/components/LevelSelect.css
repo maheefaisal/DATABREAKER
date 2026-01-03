@@ -1,0 +1,100 @@
+.level-select-screen {
+    padding-top: var(--spacing-xl);
+}
+
+.header-subtitle {
+    font-size: 0.9rem;
+    color: rgba(0, 230, 118, 0.7);
+    margin-top: var(--spacing-xs);
+}
+
+.progress-indicator {
+    background: var(--surface);
+    border: 2px solid var(--matrix-green);
+    border-radius: var(--radius-sm);
+    padding: var(--spacing-sm) var(--spacing-md);
+}
+
+.progress-text {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    color: var(--matrix-green-light);
+}
+
+.level-icon {
+    font-size: 3rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.level-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: var(--spacing-md);
+    padding-top: var(--spacing-md);
+    border-top: 1px solid rgba(0, 230, 118, 0.2);
+}
+
+.difficulty-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.difficulty-badge.beginner {
+    background: rgba(0, 230, 118, 0.2);
+    color: var(--matrix-green-light);
+    border: 1px solid var(--matrix-green);
+}
+
+.difficulty-badge.intermediate {
+    background: rgba(255, 196, 0, 0.2);
+    color: var(--warning-amber);
+    border: 1px solid var(--warning-amber);
+}
+
+.difficulty-badge.advanced {
+    background: rgba(255, 23, 68, 0.2);
+    color: var(--error-red);
+    border: 1px solid var(--error-red);
+}
+
+.completed-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--matrix-green-light);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.stats-panel {
+    margin-top: var(--spacing-xl);
+    background: var(--surface);
+    border: 2px solid var(--matrix-green);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-lg);
+}
+
+.stat-item {
+    margin-bottom: var(--spacing-md);
+}
+
+.stat-item:last-child {
+    margin-bottom: 0;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    margin-bottom: var(--spacing-sm);
+    color: rgba(0, 230, 118, 0.8);
+}
+
+@media (max-width: 767px) {
+    .level-grid {
+        grid-template-columns: 1fr;
+    }
+}
